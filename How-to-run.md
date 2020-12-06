@@ -1,4 +1,4 @@
-### Follow those steps:
+### Follow those steps for installing full version:
 
 # 1. Download xText 
 Help -> Install new Software -> Add -> Download from: http://download.eclipse.org/modeling/tmf/xtext/updates/composite/releases/
@@ -21,6 +21,11 @@ Help -> Install new Software -> Add -> Download from: http://download.eclipse.or
 # 5. Usage
 * In the file ".translator" you can write any kind of BPMN xml.
 * Everytime a change will occur a new file with the translation in code will be generated.
+
+### Follow those steps for installing portable version:
+* Download .jar file
+* Create somewhere a file with .translator extension
+* Run .jar file
 
 # 6. Optional
 For better understand how the parse tree will be generated is suggested to use ANTLRWorks: https://www.antlr3.org/works/ .
