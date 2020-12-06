@@ -22,11 +22,11 @@ Help -> Install new Software -> Add -> Download from: http://download.eclipse.or
 * In the file ".translator" you can write any kind of BPMN xml.
 * Everytime a change will occur a new file with the translation in code will be generated.
 
+# 6. Optional
+For better understand how the parse tree will be generated is suggested to use ANTLRWorks: https://www.antlr3.org/works/ .
+Copy all the grammar in the file /org.xtext.BPMN_translator/src-gen/org/xtext/parser/antlr/internal/DebugInternalBPMN_translator.g into ANTLRWorks and run it: a graphical parse tree will be generated. 
+
 ### Follow those steps for installing portable version:
 * Download .jar file
 * Create somewhere a file with .translator extension
 * Run .jar file
-
-# 6. Optional
-For better understand how the parse tree will be generated is suggested to use ANTLRWorks: https://www.antlr3.org/works/ .
-Copy all the grammar in the file /org.xtext.BPMN_translator/src-gen/org/xtext/parser/antlr/internal/DebugInternalBPMN_translator.g into ANTLRWorks and run it: a graphical parse tree will be generated. 
